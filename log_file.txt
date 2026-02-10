@@ -1,0 +1,12 @@
+ADD(2,3)
+Error: invalid format. Use like 1+1 or 12*3
+1 + 1
+Error: invalid format. Use like 1+1 or 12*3
+1+1
+Result = 2
+2*3
+Result = 6
+4/3
+Result = 1
+quit
+Bye!
